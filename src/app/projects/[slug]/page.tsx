@@ -6,6 +6,7 @@ import GlassCard from '@/components/ui/GlassCard'
 import Tag from '@/components/ui/Tag'
 import BrowserMockup from '@/components/projects/BrowserMockup'
 import MermaidDiagram from '@/components/projects/MermaidDiagram'
+import { imageSrcSet } from '@/lib/images'
 import CodeBlock from '@/components/projects/CodeBlock'
 
 interface Props {
@@ -153,6 +154,8 @@ export default async function ProjectDetailPage({ params }: Props) {
             {(project.detailImage || project.image) ? (
               <img
                 src={project.detailImage || project.image}
+                srcSet={imageSrcSet((project.detailImage || project.image)!)}
+                sizes="(min-width: 1152px) 1088px, 100vw"
                 alt={`${project.name} screenshot`}
                 className="w-full h-auto block"
               />

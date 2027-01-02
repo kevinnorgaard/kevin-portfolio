@@ -58,8 +58,21 @@ export default function MermaidDiagram({ chart, className }: MermaidDiagramProps
       }
     }
 
-    render()
-    return () => { cancelled = true }
+    // Mermaid is large, so only load it once the diagram is about to scroll into view
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return
+        observer.disconnect()
+        render()
+      },
+      { rootMargin: '400px' },
+    )
+    if (ref.current) observer.observe(ref.current)
+
+    return () => {
+      cancelled = true
+      observer.disconnect()
+    }
   }, [chart, id])
 
   return (

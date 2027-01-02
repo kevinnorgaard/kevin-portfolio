@@ -4,6 +4,7 @@ import Link from 'next/link'
 import type { Project } from '@/data/types'
 import GlassCard from '@/components/ui/GlassCard'
 import Tag from '@/components/ui/Tag'
+import { imageSrcSet } from '@/lib/images'
 
 
 interface ProjectCardProps {
@@ -32,6 +33,9 @@ export default function ProjectCard({ project, maxTags = 4 }: ProjectCardProps) 
           {project.image || project.video ? (
             <img
               src={project.image || `https://img.youtube.com/vi/${project.video}/maxresdefault.jpg`}
+              srcSet={project.image && imageSrcSet(project.image)}
+              sizes="(min-width: 768px) 370px, 100vw"
+              loading="lazy"
               alt={`${project.name} screenshot`}
               className="w-full h-full object-cover object-top"
             />
