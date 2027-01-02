@@ -72,4 +72,5 @@ Alternatively, use FTP (FileZilla or similar):
 - `output: 'export'` — enables static HTML generation (`next build` → `out/`)
 - `images: { unoptimized: true }` — required for static export (no Next.js image optimization server)
 - `trailingSlash: true` — generates `page/index.html` style paths for cPanel compatibility
-- Mermaid.js is dynamically imported client-side to avoid SSR issues with the static export
+- Mermaid.js is dynamically imported client-side to avoid SSR issues with the static export, and only once its diagram is about to scroll into view
+- `npm run images -- <screenshot>` turns a screenshot into the two WebP sizes each project image needs (`name.webp` and `name-800.webp` in `public/images`)

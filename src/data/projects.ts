@@ -10,8 +10,8 @@ export const projects: Project[] = [
     period: '2025',
     summary:
       'A lightweight analytics platform built as an alternative to Google Analytics — designed to track pageviews, clicks, scroll depth, and session timelines across multiple sites without cookies or third-party scripts. Features real-time user journey visualization, cross-subdomain session stitching, geographic breakdowns, and a first-party tracker that works even when ad blockers are active.',
-    image: '/images/pulse.png',
-    detailImage: '/images/pulse-detail.png',
+    image: '/images/pulse.webp',
+    detailImage: '/images/pulse-detail.webp',
     tags: ['Next.js', 'TypeScript', 'Supabase', 'Vercel', 'Tailwind CSS', 'PostgreSQL'],
     order: 4,
     featured: true,
@@ -215,7 +215,7 @@ export const projects: Project[] = [
     period: '2018 – 2022',
     summary:
       'A full-stack platform serving recruits, active members, and alumni — with CMS-driven exec board and leadership history profiles, a recruitment interest form and event check-in flow, per-event attendance tracking, composite photo galleries, and a password-protected admin dashboard. Collected 250+ PNM contacts and 150+ alumni profiles within two years.',
-    image: '/images/uci-phi-psi.png',
+    image: '/images/uci-phi-psi.webp',
     tags: ['Angular 21', 'TypeScript', 'Firebase', 'GraphQL', 'Apollo'],
     order: 2,
     featured: true,
@@ -313,7 +313,7 @@ type MembershipPage {
     period: '2020 – 2021',
     summary:
       'An Angular SPA with a centralized Contentful-driven content layer — featuring an interactive FullCalendar event calendar, exec board and alumni directory profiles, toggleable speaker archives, and Mailchimp newsletter integration. Officers update all content without redeployment.',
-    image: '/images/uci-sba.png',
+    image: '/images/uci-sba.webp',
     tags: ['Angular', 'TypeScript', 'Contentful', 'RxJS', 'FullCalendar', 'Bootstrap 3', 'Moment.js'],
     order: 5,
     featured: true,
@@ -405,7 +405,7 @@ type HomepageSection {
     period: '2020',
     summary:
       'A server-side rendered lifestyle content platform serving multi-category articles across fashion, beauty, wellness, and art -- powered by Angular 21 with Express 5, Contentful CMS, Disqus comments, and strong SEO, deployed on Google Cloud Run.',
-    image: '/images/carina-collective.png',
+    image: '/images/carina-collective.webp',
     tags: ['Angular 21', 'TypeScript', 'GCP', 'Docker', 'Express 5', 'Cloud Run'],
     order: 3,
     featured: true,
